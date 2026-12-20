@@ -1,7 +1,10 @@
 # Jing Li
 
-Product manager who builds working AI prototypes to learn by doing, and to make a spec concrete
-for engineers and stakeholders ("build to define").
+Principal AI Product Manager: 0-to-1 B2B enterprise ML/AI and data platforms. 7 years in product
+(Amazon supply chain, FedEx Dataworks) after 10 years running logistics operations.
+
+I build working agentic-AI prototypes to define products, evals first, and I lead AI transformation
+focused on ROI realization.
 
 ## Projects
 
